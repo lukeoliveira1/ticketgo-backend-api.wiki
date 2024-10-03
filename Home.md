@@ -4,11 +4,11 @@ O TicketGo oferece uma API Backend para suportar a criação, venda e compra de 
 
 ## Principais funcionalidades:
 
-### Criação do anúncio do seu ingresso.
+### Criação do anúncio do seu ingresso
 
 Com nossa plataforma, você pode criar o anúncio do seu evento e da venda do ingresso dentro do nosso sistema. Criando uma nova ferramenta de vendas para o usuário e facilitando também o seu contato com o cliente final (comprador do ingresso).
 
-### Compra do ingresso.
+### Compra do ingresso
 
 A venda e compra do ingresso será também dentro da nossa plataforma, de forma rápida e segura, o usuário poderá adquirir seu ingresso em nosso sistema e o receberá instantes após o pagamento confirmado em seu e-mail. Transformando um processo que poderia ser exaustivo e demorado em algo rápido e simples.
 
